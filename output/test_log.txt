@@ -1,0 +1,21 @@
+T01 R=0 E=0 A=0 B=0 expected=0 observed=0 PASS
+T02 R=0 E=0 A=0 B=1 expected=0 observed=0 PASS
+T03 R=0 E=0 A=1 B=0 expected=0 observed=0 PASS
+T04 R=0 E=0 A=1 B=1 expected=0 observed=0 PASS
+T05 R=0 E=1 A=0 B=0 expected=0 observed=0 PASS
+T06 R=0 E=1 A=0 B=1 expected=0 observed=0 PASS
+T07 R=0 E=1 A=1 B=0 expected=0 observed=0 PASS
+T08 R=0 E=1 A=1 B=1 expected=1 observed=1 PASS
+T09 R=1 E=0 A=0 B=0 expected=0 observed=0 PASS
+T10 R=1 E=0 A=0 B=1 expected=0 observed=0 PASS
+T11 R=1 E=0 A=1 B=0 expected=0 observed=0 PASS
+T12 R=1 E=0 A=1 B=1 expected=0 observed=0 PASS
+T13 R=1 E=1 A=0 B=0 expected=0 observed=0 PASS
+T14 R=1 E=1 A=0 B=1 expected=0 observed=0 PASS
+T15 R=1 E=1 A=1 B=0 expected=0 observed=0 PASS
+T16 R=1 E=1 A=1 B=1 expected=0 observed=0 PASS
+Unique input combinations: 16/16
+Truth table rows passed: 16/16
+Validation T01: expected=[1] observed=[1] PASS
+Validation T02: expected=[REJECTED: missing value for input_b] observed=[REJECTED: missing value for input_b] PASS
+Validation T03: expected=[REJECTED: input_a=2 is not 0 or 1] observed=[REJECTED: input_a=2 is not 0 or 1] PASS
